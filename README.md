@@ -6,8 +6,8 @@ Este projeto foi desenvolvido como aplicação prática dos conceitos adquiridos
 
 O simulador demonstra a consolidação dos seguintes objetivos de aprendizagem da ementa:
 
-* **Aplicação de Métodos Numéricos (Obj. i):** Utilização do **Método de Diferenças Finitas (MDF)** para discretização espacial de Equações Diferenciais Parciais (EDPs), conforme o tópico 7.1 do conteúdo programático.
-* **Desenvolvimento de Códigos Computacionais (Obj. ii):** Implementação de algoritmos numéricos em linguagem Python, traduzindo a teoria matemática (Laplaciano discreto e Integração de Euler) em soluções de engenharia.
+* **Aplicação de Métodos Numéricos (Obj. i):** Utilização do **Método de Diferenças Finitas (MDF)** para discretização espacial de Equações Diferenciais Parciais (EDPs), 
+* **Desenvolvimento de Códigos Computacionais (Obj. ii):** Implementação de algoritmos numéricos em linguagem Python, traduzindo a teoria matemática (Laplaciano discreto e Integração de Euler).
 
 
 
